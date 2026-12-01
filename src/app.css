@@ -1,0 +1,189 @@
+/* Identité de l'app Quiz Oiseaux : vert sapin. Le reste vient de famille-core/theme.css. */
+:root {
+  --fc-primary: #2e7d6b;
+  --fc-primary-text: #ffffff;
+  --qo-soft: #dcefe9;
+  --qo-soft-text: #1d5a4c;
+  --qo-good: #2e7d32;
+  --qo-good-soft: #e3f3e4;
+  --qo-good-text: #1b5e20;
+  --qo-bad: #c62828;
+  --qo-bad-soft: #fbe5e5;
+  --qo-bad-text: #8e1c1c;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --fc-primary: #6cc4a8;
+    --fc-primary-text: #0b2a22;
+    --qo-soft: #1d3a33;
+    --qo-soft-text: #cdeee4;
+    --qo-good: #81c784;
+    --qo-good-soft: #1f3a22;
+    --qo-good-text: #c8e6c9;
+    --qo-bad: #ef9a9a;
+    --qo-bad-soft: #3d1f1f;
+    --qo-bad-text: #ffcdd2;
+  }
+}
+:root[data-theme='dark'] {
+  --fc-primary: #6cc4a8;
+  --fc-primary-text: #0b2a22;
+  --qo-soft: #1d3a33;
+  --qo-soft-text: #cdeee4;
+  --qo-good: #81c784;
+  --qo-good-soft: #1f3a22;
+  --qo-good-text: #c8e6c9;
+  --qo-bad: #ef9a9a;
+  --qo-bad-soft: #3d1f1f;
+  --qo-bad-text: #ffcdd2;
+}
+
+.page {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 0.75rem 1rem 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  min-height: 48px;
+}
+.link-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 48px;
+  padding: 0 0.6rem;
+  margin-left: -0.6rem;
+  font: inherit;
+  font-weight: 600;
+  color: var(--fc-text);
+  background: none;
+  border: none;
+  border-radius: 12px;
+  text-decoration: none;
+  cursor: pointer;
+}
+.link-btn,
+.fc-btn {
+  white-space: nowrap;
+}
+.chip {
+  font-size: 0.9rem;
+  color: var(--fc-muted);
+  background: var(--fc-surface);
+  border: 1px solid var(--fc-border);
+  border-radius: 999px;
+  padding: 0.3rem 0.8rem;
+}
+
+h1,
+h2 {
+  margin: 0;
+  line-height: 1.2;
+}
+.title {
+  text-align: center;
+  padding: 0.4rem 0;
+}
+.title h1 {
+  font-size: 2rem;
+}
+.title p {
+  margin: 0.2rem 0 0;
+}
+
+.label {
+  font-size: 0.95rem;
+  color: var(--fc-muted);
+  margin: 0 0 0.4rem;
+}
+
+/* Choix segmentés (mode du classement) */
+.seg {
+  display: flex;
+  gap: 0.45rem;
+}
+.seg button {
+  flex: 1;
+  min-height: 52px;
+  font: inherit;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--fc-text);
+  background: var(--fc-surface);
+  border: 1.5px solid var(--fc-border);
+  border-radius: 14px;
+  cursor: pointer;
+}
+.seg button[aria-pressed='true'] {
+  background: var(--qo-soft);
+  color: var(--qo-soft-text);
+  border: 2px solid var(--fc-primary);
+}
+
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+.row-btns {
+  display: flex;
+  gap: 0.6rem;
+}
+.row-btns > * {
+  flex: 1;
+}
+.row-btns > .grow {
+  flex: 2;
+}
+
+.soft {
+  background: var(--qo-soft);
+  color: var(--qo-soft-text);
+  border-radius: 14px;
+  padding: 0.8rem 1rem;
+  text-align: center;
+}
+
+.center {
+  text-align: center;
+}
+
+/* Bandeaux en haut de l'écran */
+.banner {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  padding: 0.5rem 1rem;
+  font-size: 0.95rem;
+  background: var(--fc-surface);
+  border-bottom: 1px solid var(--fc-border);
+}
+.banner .fc-btn {
+  min-height: 44px;
+  padding: 0.4rem 0.9rem;
+}
+.banner.offline {
+  justify-content: center;
+  color: var(--fc-muted);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
