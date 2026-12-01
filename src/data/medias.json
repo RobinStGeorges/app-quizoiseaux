@@ -1,1 +1,706 @@
-{}
+{
+  "Accipiter nisus": {
+    "image": {
+      "fichier": "accipiter-nisus.jpg",
+      "auteur": "Dion Art",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%AF%D1%81%D1%82%D1%80%D0%B5%D0%B1-%D0%BF%D0%B5%D1%80%D0%B5%D0%BF%D0%B5%D0%BB%D1%8F%D1%82%D0%BD%D0%B8%D0%BA_(Accipiter_nisus,_m),_%D0%98%D0%B7%D0%BC%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D1%80%D0%BA.jpg"
+    },
+    "son": {
+      "fichier": "accipiter-nisus-chant.mp3",
+      "auteur": "Jan Cibulka",
+      "licence": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Accipiter_nisus_-_Eurasian_Sparrowhawk_XC380491.mp3"
+    }
+  },
+  "Aegithalos caudatus": {
+    "image": {
+      "fichier": "aegithalos-caudatus.jpg",
+      "auteur": "Alexis Lours",
+      "licence": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Long-tailed_tit_Gennevilliers_2022_02_25.jpg"
+    },
+    "son": {
+      "fichier": "aegithalos-caudatus-chant.mp3",
+      "auteur": "Jochem verweij",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Aegithalos_caudatus_-_Long-tailed_Tit_XC512590.mp3"
+    }
+  },
+  "Alauda arvensis": {
+    "image": {
+      "fichier": "alauda-arvensis.jpg",
+      "auteur": "Daniel Pettersson",
+      "licence": "CC BY-SA 2.5 se",
+      "source": "https://commons.wikimedia.org/wiki/File:Alauda_arvensis_2.jpg"
+    },
+    "son": {
+      "fichier": "alauda-arvensis-chant.mp3",
+      "auteur": "Jens Loose",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Alauda_arvensis_-_Eurasian_Skylark_XC528350.mp3"
+    }
+  },
+  "Apus apus": {
+    "image": {
+      "fichier": "apus-apus.jpg",
+      "auteur": "Alexis Lours",
+      "licence": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Common_Swift_2025_07_18_02_(cropped).jpg"
+    },
+    "son": {
+      "fichier": "apus-apus-chant.mp3",
+      "auteur": "Luis Alvarez Menendez",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Apus_apus_-_Common_Swift_XC554033.mp3"
+    }
+  },
+  "Asio otus": {
+    "image": {
+      "fichier": "asio-otus.jpg",
+      "auteur": "Goéry Valance",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Asio_Otus.jpg"
+    },
+    "son": {
+      "fichier": "asio-otus-chant.mp3",
+      "auteur": "Vidar",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Asio_otus_-_Long-eared_Owl_XC571684.mp3"
+    }
+  },
+  "Athene noctua": {
+    "image": {
+      "fichier": "athene-noctua.jpg",
+      "auteur": "Andy Morffew from Itchen Abbas, Hampshire, UK",
+      "licence": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Posing_(19312516733).jpg"
+    },
+    "son": {
+      "fichier": "athene-noctua-chant.mp3",
+      "auteur": "Joost van Bruggen",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Athene_noctua_-_Little_Owl_XC431980.mp3"
+    }
+  },
+  "Bubo bubo": {
+    "image": {
+      "fichier": "bubo-bubo.jpg",
+      "auteur": "Martin Mecnarowski ( http://www.photomecan.eu/ )",
+      "licence": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bubo_bubo_1_(Martin_Mecnarowski).jpg"
+    },
+    "son": {
+      "fichier": "bubo-bubo-chant.mp3",
+      "auteur": "Mirko Tomasi",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bubo_bubo_-_Eurasian_Eagle-Owl_XC461330.mp3"
+    }
+  },
+  "Buteo buteo": {
+    "image": {
+      "fichier": "buteo-buteo.jpg",
+      "auteur": "caroline legg",
+      "licence": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Common_Buzzard_by_caroline_legg_(cropped).jpg"
+    },
+    "son": {
+      "fichier": "buteo-buteo-chant.mp3",
+      "auteur": "Benoît Van Hecke",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Buteo_buteo_-_Common_Buzzard_XC538678.mp3"
+    }
+  },
+  "Carduelis carduelis": {
+    "image": {
+      "fichier": "carduelis-carduelis.jpg",
+      "auteur": "Pierre Dalous",
+      "licence": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Carduelis_carduelis_(2012).jpg"
+    },
+    "son": {
+      "fichier": "carduelis-carduelis-chant.mp3",
+      "auteur": "Jochem verweij",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Carduelis_carduelis_-_European_Goldfinch_XC503634.mp3"
+    }
+  },
+  "Certhia brachydactyla": {
+    "image": {
+      "fichier": "certhia-brachydactyla.jpg",
+      "auteur": "א (Aleph)",
+      "licence": "CC BY-SA 2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:Short-toed_Treecreeper_(Certhia_brachydactyla).jpg"
+    },
+    "son": {
+      "fichier": "certhia-brachydactyla-chant.mp3",
+      "auteur": "Marie-Lan Taÿ Pamart",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Certhia_brachydactyla_-_Short-toed_Treecreeper_XC474868.mp3"
+    }
+  },
+  "Chloris chloris": {
+    "image": {
+      "fichier": "chloris-chloris.jpg",
+      "auteur": "Reinhold Möller Ermell",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Gr%C3%BCnfink_(Chloris_chloris)_Sonnenblume-20250928-RM-104703.jpg"
+    },
+    "son": {
+      "fichier": "chloris-chloris-chant.mp3",
+      "auteur": "Ryan Hodnett",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:European_Greenfinch_(Chloris_chloris)_call_-_B%C3%A6rum,_Norway_2021-04-04.mp3"
+    }
+  },
+  "Circus aeruginosus": {
+    "image": {
+      "fichier": "circus-aeruginosus.jpg",
+      "auteur": "Stephan Sprinz",
+      "licence": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:M%C3%A4nnliche_Rohrweihe_im_Flug_04.jpg"
+    }
+  },
+  "Columba palumbus": {
+    "image": {
+      "fichier": "columba-palumbus.jpg",
+      "auteur": "Stephan Sprinz",
+      "licence": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ringeltaube_auf_Norderney_02_(cropped).jpg"
+    },
+    "son": {
+      "fichier": "columba-palumbus-chant.mp3",
+      "auteur": "Alexander Kurthy",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Columba_palumbus_-_Common_Wood_Pigeon_XC108354.mp3"
+    }
+  },
+  "Corvus corone": {
+    "image": {
+      "fichier": "corvus-corone.jpg",
+      "auteur": "Alexis Lours",
+      "licence": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Carrion_crow_2022_04_05_05_01.jpg"
+    },
+    "son": {
+      "fichier": "corvus-corone-chant.mp3",
+      "auteur": "Marie-Lan Taÿ Pamart",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Corvus_corone_-_Carrion_Crow_XC491082.mp3"
+    }
+  },
+  "Cuculus canorus": {
+    "image": {
+      "fichier": "cuculus-canorus.jpg",
+      "auteur": "Andrey Gulivanov",
+      "licence": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Cuculus_canorus_441344397.jpg"
+    },
+    "son": {
+      "fichier": "cuculus-canorus-chant.ogg",
+      "auteur": "Barracuda1983",
+      "licence": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Cuculus_canorus_song.ogg"
+    }
+  },
+  "Cyanistes caeruleus": {
+    "image": {
+      "fichier": "cyanistes-caeruleus.jpg",
+      "auteur": "Dion Art",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9B%D0%B0%D0%B7%D0%BE%D1%80%D0%B5%D0%B2%D0%BA%D0%B0_(Cyanistes_caeruleus),_%D0%91%D0%B8%D1%82%D1%86%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BB%D0%B5%D1%81.jpg"
+    },
+    "son": {
+      "fichier": "cyanistes-caeruleus-chant.mp3",
+      "auteur": "Benoît Van Hecke",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Cyanistes_caeruleus_-_Eurasian_Blue_Tit_XC538220.mp3"
+    }
+  },
+  "Dendrocopos major": {
+    "image": {
+      "fichier": "dendrocopos-major.jpg",
+      "auteur": "AbdAllah Elgolli",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pic_%C3%A9peiche_cap_n%C3%A9gro.jpg"
+    },
+    "son": {
+      "fichier": "dendrocopos-major-chant.mp3",
+      "auteur": "Sander Pieterse",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Dendrocopos_major_-_Great_Spotted_Woodpecker_XC47350.mp3"
+    }
+  },
+  "Emberiza citrinella": {
+    "image": {
+      "fichier": "emberiza-citrinella.jpg",
+      "auteur": "Andreas Trepte",
+      "licence": "CC BY-SA 2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:Yellowhammer.jpg"
+    },
+    "son": {
+      "fichier": "emberiza-citrinella-chant.mp3",
+      "auteur": "Alexander Kürthy",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Emberiza_citrinella_-_Yellowhammer_XC481630.mp3"
+    }
+  },
+  "Erithacus rubecula": {
+    "image": {
+      "fichier": "erithacus-rubecula.jpg",
+      "auteur": "Giles Laurent",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:030_European_robin_in_the_Camargue_Photo_by_Giles_Laurent.jpg"
+    },
+    "son": {
+      "fichier": "erithacus-rubecula-chant.mp3",
+      "auteur": "Marie-Lan Taÿ Pamart",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Erithacus_rubecula_-_European_Robin_XC559972.mp3"
+    }
+  },
+  "Falco peregrinus": {
+    "image": {
+      "fichier": "falco-peregrinus.jpg",
+      "auteur": "Georges Lignier (georges.lignier@wanadoo.fr)",
+      "licence": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Faucon_pelerin_7_mai.jpg"
+    }
+  },
+  "Falco tinnunculus": {
+    "image": {
+      "fichier": "falco-tinnunculus.jpg",
+      "auteur": "Andreas Trepte",
+      "licence": "CC BY-SA 2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:Common_kestrel_falco_tinnunculus.jpg"
+    },
+    "son": {
+      "fichier": "falco-tinnunculus-chant.mp3",
+      "auteur": "Marie-Lan Taÿ Pamart",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Falco_tinnunculus_-_Common_Kestrel_XC485216.mp3"
+    }
+  },
+  "Fringilla coelebs": {
+    "image": {
+      "fichier": "fringilla-coelebs.jpg",
+      "auteur": "Andreas Trepte",
+      "licence": "CC BY-SA 2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:Chaffinch_(Fringilla_coelebs).jpg"
+    },
+    "son": {
+      "fichier": "fringilla-coelebs-chant.ogg",
+      "auteur": "Th.Voekler",
+      "licence": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Fringilla_coelebs_singing.ogg"
+    }
+  },
+  "Garrulus glandarius": {
+    "image": {
+      "fichier": "garrulus-glandarius.jpg",
+      "auteur": "Luc Viatour",
+      "licence": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Garrulus_glandarius_1_Luc_Viatour.jpg"
+    },
+    "son": {
+      "fichier": "garrulus-glandarius-chant.ogg",
+      "auteur": "Sander Terlouw",
+      "licence": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Garrulus_glandarius_song.ogg"
+    }
+  },
+  "Hirundo rustica": {
+    "image": {
+      "fichier": "hirundo-rustica.jpg",
+      "auteur": "Dion Art",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%B5%D1%80%D0%B5%D0%B2%D0%B5%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%BB%D0%B0%D1%81%D1%82%D0%BE%D1%87%D0%BA%D0%B0_(Hirundo_rustica),_%D0%9C%D0%B5%D0%BB%D0%B8%D1%85%D0%BE%D0%B2%D0%BE.jpg"
+    },
+    "son": {
+      "fichier": "hirundo-rustica-chant.mp3",
+      "auteur": "Jonathon Jongsma",
+      "licence": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hirundo_rustica_-_Barn_Swallow_XC83449.mp3"
+    }
+  },
+  "Linaria cannabina": {
+    "image": {
+      "fichier": "linaria-cannabina.jpg",
+      "auteur": "Pierre Dalous",
+      "licence": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Linaria_cannabina_-_Linotte_m%C3%A9lodieuse.jpg"
+    }
+  },
+  "Luscinia megarhynchos": {
+    "image": {
+      "fichier": "luscinia-megarhynchos.jpg",
+      "auteur": "Carlos Delgado",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Luscinia_megarhynchos_-_01.jpg"
+    },
+    "son": {
+      "fichier": "luscinia-megarhynchos-chant.mp3",
+      "auteur": "Benoît Van Hecke",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Luscinia_megarhynchos_-_Common_Nightingale_XC546171.mp3"
+    }
+  },
+  "Milvus migrans": {
+    "image": {
+      "fichier": "milvus-migrans.jpg",
+      "auteur": "Thomas Kraft ( ThKraft )",
+      "licence": "CC BY-SA 2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:Milvus_migrans_front(ThKraft).jpg"
+    },
+    "son": {
+      "fichier": "milvus-migrans-chant.mp3",
+      "auteur": "Anne Ndung'u",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Milvus_migrans_-_Black_Kite_XC365863.mp3"
+    }
+  },
+  "Milvus milvus": {
+    "image": {
+      "fichier": "milvus-milvus.jpg",
+      "auteur": "Noel Reynolds",
+      "licence": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Milvus_milvus_Jura.jpg"
+    },
+    "son": {
+      "fichier": "milvus-milvus-chant.mp3",
+      "auteur": "Pascal Christe",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Milvus_milvus_-_Red_Kite_XC576967.mp3"
+    }
+  },
+  "Oriolus oriolus": {
+    "image": {
+      "fichier": "oriolus-oriolus.jpg",
+      "auteur": "Johann Friedrich Naumann / Franz Eugen Köhler",
+      "licence": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Goldenoriole26.jpg"
+    },
+    "son": {
+      "fichier": "oriolus-oriolus-chant.mp3",
+      "auteur": "Nikita Panfilov",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Oriolus_oriolus_-_Eurasian_Golden_Oriole_XC563031.mp3"
+    }
+  },
+  "Otus scops": {
+    "image": {
+      "fichier": "otus-scops.jpg",
+      "auteur": "Frank Vassen from Brussels, Belgium",
+      "licence": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Scops_Owl_(Otus_scops),_Kalloni,_Lesvos,_Greece,_19.04.2015_(16773748434).jpg"
+    },
+    "son": {
+      "fichier": "otus-scops-chant.mp3",
+      "auteur": "GESHORS Yann",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Otus_scops_-_Eurasian_Scops_Owl_XC554663.mp3"
+    }
+  },
+  "Parus major": {
+    "image": {
+      "fichier": "parus-major.jpg",
+      "auteur": "Luc Viatour",
+      "licence": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Parus_major_2_Luc_Viatour.jpg"
+    },
+    "son": {
+      "fichier": "parus-major-chant.ogg",
+      "auteur": "Vladimir Yu. Arkhipov, Arkhivov",
+      "licence": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Parus_major_song.ogg"
+    }
+  },
+  "Passer domesticus": {
+    "image": {
+      "fichier": "passer-domesticus.jpg",
+      "auteur": "Davidvraju",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:House_sparrow_David_Raju_(2).jpg"
+    },
+    "son": {
+      "fichier": "passer-domesticus-chant.mp3",
+      "auteur": "Benoît Van Hecke",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Passer_domesticus_-_House_Sparrow_XC543237.mp3"
+    }
+  },
+  "Perdix perdix": {
+    "image": {
+      "fichier": "perdix-perdix.jpg",
+      "auteur": "Marek Szczepanek",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Perdix_perdix_2_(Marek_Szczepanek).jpg"
+    }
+  },
+  "Phasianus colchicus": {
+    "image": {
+      "fichier": "phasianus-colchicus.jpg",
+      "auteur": "Charles J. Sharp",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Common_pheasant_(Phasianus_colchicus)_cock_2.jpg"
+    },
+    "son": {
+      "fichier": "phasianus-colchicus-chant.ogg",
+      "auteur": "Jonathon Jongsma",
+      "licence": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Phasianus_colchicus_-_Common_Pheasant_-_XC115583.ogg"
+    }
+  },
+  "Phoenicurus ochruros": {
+    "image": {
+      "fichier": "phoenicurus-ochruros.jpg",
+      "auteur": "Rémih",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Phoenicurus_ochruros_@_Calanque_des_Pierres-Tomb%C3%A9es_19.jpg"
+    },
+    "son": {
+      "fichier": "phoenicurus-ochruros-chant.mp3",
+      "auteur": "Marie-Lan Taÿ Pamart",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Phoenicurus_ochruros_-_Black_Redstart_XC560014.mp3"
+    }
+  },
+  "Phylloscopus collybita": {
+    "image": {
+      "fichier": "phylloscopus-collybita.jpg",
+      "auteur": "Andreas Trepte",
+      "licence": "CC BY-SA 2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:Chiffchaff_-_Phylloscopus_collybita.jpg"
+    },
+    "son": {
+      "fichier": "phylloscopus-collybita-chant.ogg",
+      "auteur": "Kolmkolm",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Chiffchaff_(Phylloscopus_collybita)song_Germany.ogg"
+    }
+  },
+  "Pica pica": {
+    "image": {
+      "fichier": "pica-pica.jpg",
+      "auteur": "Alexis Lours",
+      "licence": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Eurasian_magpie_2024_03_03_02.jpg"
+    },
+    "son": {
+      "fichier": "pica-pica-chant.mp3",
+      "auteur": "Benoît Van Hecke",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pica_pica_-_Eurasian_Magpie_XC537413.mp3"
+    }
+  },
+  "Picus viridis": {
+    "image": {
+      "fichier": "picus-viridis.jpg",
+      "auteur": "Charles J. Sharp",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:European_green_woodpecker_(Picus_viridis)_female.jpg"
+    },
+    "son": {
+      "fichier": "picus-viridis-chant.mp3",
+      "auteur": "Alvaro Ortiz Troncoso",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Picus_viridis_-_European_Green_Woodpecker_XC416424.mp3"
+    }
+  },
+  "Prunella modularis": {
+    "image": {
+      "fichier": "prunella-modularis.jpg",
+      "auteur": "Dominic Nelson",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Dunnock_in_Bute_Park,_Cardiff.jpg"
+    },
+    "son": {
+      "fichier": "prunella-modularis-chant.mp3",
+      "auteur": "Benoît Van Hecke",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Prunella_modularis_-_Dunnock_XC546169.mp3"
+    }
+  },
+  "Pyrrhula pyrrhula": {
+    "image": {
+      "fichier": "pyrrhula-pyrrhula.jpg",
+      "auteur": "Francis Franklin",
+      "licence": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bullfinch_male.jpg"
+    },
+    "son": {
+      "fichier": "pyrrhula-pyrrhula-chant.mp3",
+      "auteur": "Benoît Van Hecke",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pyrrhula_pyrrhula_-_Eurasian_Bullfinch_XC539302.mp3"
+    }
+  },
+  "Regulus regulus": {
+    "image": {
+      "fichier": "regulus-regulus.jpg",
+      "auteur": "Alexis Lours",
+      "licence": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Goldcrest_2025_11_21_05.jpg"
+    },
+    "son": {
+      "fichier": "regulus-regulus-chant.mp3",
+      "auteur": "Hannu Varkki",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Regulus_regulus_-_Goldcrest_XC501794.mp3"
+    }
+  },
+  "Saxicola rubicola": {
+    "image": {
+      "fichier": "saxicola-rubicola.jpg",
+      "auteur": "Henrik Grönvold (d. 1940); in a book by Arthur G. Butler (d. 1925)",
+      "licence": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Stonechat_Gr%C3%B6nvold.jpg"
+    },
+    "son": {
+      "fichier": "saxicola-rubicola-chant.mp3",
+      "auteur": "Alexander Kurthy",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Saxicola_rubicola_-_European_Stonechat_XC86886.mp3"
+    }
+  },
+  "Sitta europaea": {
+    "image": {
+      "fichier": "sitta-europaea.jpg",
+      "auteur": "Smudge 9000",
+      "licence": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sitta_europaea_-Kent,_England-8.jpg"
+    },
+    "son": {
+      "fichier": "sitta-europaea-chant.mp3",
+      "auteur": "Joost van Bruggen",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sitta_europaea_-_Eurasian_Nuthatch_XC433160.mp3"
+    }
+  },
+  "Streptopelia decaocto": {
+    "image": {
+      "fichier": "streptopelia-decaocto.jpg",
+      "auteur": "Alexis Lours",
+      "licence": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Eurasian_colled_dove_2024_04_18.jpg"
+    },
+    "son": {
+      "fichier": "streptopelia-decaocto-chant.mp3",
+      "auteur": "Jonathon Jongsma",
+      "licence": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Streptopelia_decaocto_-_Eurasian_Collared_Dove_XC82758.mp3"
+    }
+  },
+  "Strix aluco": {
+    "image": {
+      "fichier": "strix-aluco.jpg",
+      "auteur": "K.-M. Hansche",
+      "licence": "CC BY-SA 2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:Tawny_wiki.jpg"
+    },
+    "son": {
+      "fichier": "strix-aluco-chant.mp3",
+      "auteur": "Benoît Van Hecke",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Strix_aluco_-_Tawny_Owl_XC603209.mp3"
+    }
+  },
+  "Sturnus vulgaris": {
+    "image": {
+      "fichier": "sturnus-vulgaris.jpg",
+      "auteur": "Marek Szczepanek",
+      "licence": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sturnus_vulgaris_2_(Marek_Szczepanek).jpg"
+    },
+    "son": {
+      "fichier": "sturnus-vulgaris-chant.mp3",
+      "auteur": "Ryan Hodnett",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:European_Starling_(Sturnus_vulgaris)_Call_-_Muro,_Spain_2022-04-18.mp3"
+    }
+  },
+  "Sylvia atricapilla": {
+    "image": {
+      "fichier": "sylvia-atricapilla.jpg",
+      "auteur": "Alexis Lours",
+      "licence": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Eurasian_Blackcap_2025_04_05.jpg"
+    },
+    "son": {
+      "fichier": "sylvia-atricapilla-chant.mp3",
+      "auteur": "Pascal Christe",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sylvia_atricapilla_-_Eurasian_Blackcap_XC539580.mp3"
+    }
+  },
+  "Troglodytes troglodytes": {
+    "image": {
+      "fichier": "troglodytes-troglodytes.jpg",
+      "auteur": "Alexis Lours",
+      "licence": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Eurasian_wren_2023_12_31_02.jpg"
+    },
+    "son": {
+      "fichier": "troglodytes-troglodytes-chant.ogg",
+      "auteur": "Grantus4504",
+      "licence": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Troglodytes_troglodytes_song.ogg"
+    }
+  },
+  "Turdus merula": {
+    "image": {
+      "fichier": "turdus-merula.jpg",
+      "auteur": "Dion Art",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A7%D1%91%D1%80%D0%BD%D1%8B%D0%B9_%D0%B4%D1%80%D0%BE%D0%B7%D0%B4_(Turdus_merula,_per_aspera),_%D0%91%D0%B8%D1%82%D1%86%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BB%D0%B5%D1%81.jpg"
+    },
+    "son": {
+      "fichier": "turdus-merula-chant.ogg",
+      "auteur": "Diana Tudor",
+      "licence": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Common_Blackbird_song_(Turdus_merula).ogg"
+    }
+  },
+  "Turdus philomelos": {
+    "image": {
+      "fichier": "turdus-philomelos.jpg",
+      "auteur": "Andreas Trepte",
+      "licence": "CC BY-SA 2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:Song_Thrush_Turdus_philomelos.jpg"
+    },
+    "son": {
+      "fichier": "turdus-philomelos-chant.mp3",
+      "auteur": "Joost van Bruggen",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Turdus_philomelos_-_Song_Thrush_XC432917.mp3"
+    }
+  },
+  "Tyto alba": {
+    "image": {
+      "fichier": "tyto-alba.jpg",
+      "auteur": "Rolf Tuinstra",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:20181203_-_22.11_Kerkuil_(Tyto_alba)_22.jpg"
+    },
+    "son": {
+      "fichier": "tyto-alba-chant.mp3",
+      "auteur": "Joost van Bruggen",
+      "licence": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tyto_alba_-_Western_Barn_Owl_XC436946.mp3"
+    }
+  },
+  "Upupa epops": {
+    "image": {
+      "fichier": "upupa-epops.jpg",
+      "auteur": "Arturo Nikolai",
+      "licence": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:ABUBILLA_(Upupa_epops).jpg"
+    },
+    "son": {
+      "fichier": "upupa-epops-chant.ogg",
+      "auteur": "Fernand DEROUSSEN",
+      "licence": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Upupa_epops_%C2%B7_XC135728.ogg"
+    }
+  }
+}
